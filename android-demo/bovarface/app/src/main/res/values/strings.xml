@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">FaceRecognizeDemo</string>
+
+    <string name="company_right">©珠海全视通信息技术有限公司</string>
+
+    <string name="auth_tip">请先授权</string>
+    <string name="init_engine_tip">请先初始化算法引擎</string>
+
+    <string name="auth">授权验证</string>
+    <string name="auth_company_name">珠海全视通信息技术有限公司</string>
+    <string name="auth_code">bovarface</string>
+    <string name="auth_company_identify">bovarfacebovarfacebovarface</string>
+    <string name="auth_wait">授权中，请稍候......</string>
+    <string name="auth_success">授权成功</string>
+    <string name="auth_done">已完成授权</string>
+
+    <string name="init_face_engine">初始化算法引擎</string>
+    <string name="init_face_engine_success">初始化算法引擎完成</string>
+    <string name="init_face_engine_failed">初始化算法引擎失败：请先初始化算法引擎</string>
+
+    <string name="detect_face">人脸检测</string>
+    <string name="detect_face_by_img">从图片中检测人脸</string>
+    <string name="detect_face_by_byte">从相机数据流中检测人脸</string>
+    <string name="detect_face_has_face">检测到人脸</string>
+    <string name="detect_face_no_face">未检测到人脸</string>
+    <string name="detect_face_error">检测人脸出错</string>
+    <string name="camera_open_error">相机打开失败</string>
+
+    <string name="track_face">人脸跟踪</string>
+    <string name="track_face_has_face">追踪到人脸，当前人脸id：%s</string>
+    <string name="track_face_no_face">未追踪到人脸</string>
+
+    <string name="detect_live">活体检测</string>
+    <string name="detect_live_by_img">从图片中检测活体</string>
+    <string name="detect_live_by_byte">从相机数据流中检测活体</string>
+    <string name="detect_live_score">活体分数：%f</string>
+
+    <string name="get_feature">特征提取</string>
+    <string name="open_multi">开启多人模式</string>
+    <string name="get_feature_by_img">从图片中提取特征值</string>
+    <string name="get_feature_by_byte">从相机数据流中提取特征值</string>
+    <string name="get_feature_length">特征值：%s</string>
+
+    <string name="compare">人脸识别</string>
+    <string name="compare_score">特征值对比（识别）分数：%f</string>
+    <string name="compare_score_success">识别通过.识别分数：%f</string>
+    <string name="compare_score_fail">识别失败.识别分数：%f</string>
+    <string name="open_live">开启活体检测</string>
+    <string name="detect_live_failed">检测活体不通过</string>
+
+    <string name="set_mini_face">设置最小人脸</string>
+    <string name="set_mini_detect_face">检测最小人脸</string>
+    <string name="set_mini_track_face">追踪最小人脸</string>
+    <string name="set_mini_face_success">设置完成</string>
+
+    <string name="select_img_tip">点击图片可进行选择</string>
+    <string name="select_img_null">选择照片为空</string>
+
+    <string name="camera_setting">摄像头设置</string>
+    <string name="change_camera">切换摄像头：%d</string>
+    <string name="rotate_recognize_camera">旋转识别角度：%d</string>
+    <string name="camera_tip">若输出结果有所偏差，可尝试旋转识别角度</string>
+</resources>

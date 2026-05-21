@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.freeview.facerecognizedemo">
+
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+
+    <application
+        android:name="com.freeview.facerecognizedemo.DemoApplication"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        android:requestLegacyExternalStorage="true">
+
+        <!-- 主Activity，有launcher intent-filter，需要exported="true" -->
+        <activity
+            android:name="com.freeview.facerecognizedemo.activity.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <!-- 其他内部Activity，不需要被外部应用调用，设置exported="false" -->
+        <activity
+            android:name="com.freeview.facerecognizedemo.activity.AuthActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name="com.freeview.facerecognizedemo.activity.DetectFaceActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name="com.freeview.facerecognizedemo.activity.DetectFaceByImgActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name="com.freeview.facerecognizedemo.activity.DetectFaceByByteActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name="com.freeview.facerecognizedemo.activity.TrackFaceActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name="com.freeview.facerecognizedemo.activity.DetectLiveActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name="com.freeview.facerecognizedemo.activity.DetectLiveByImgActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name="com.freeview.facerecognizedemo.activity.DetectLiveByByteActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name="com.freeview.facerecognizedemo.activity.GetFaceFeatureActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name="com.freeview.facerecognizedemo.activity.GetFaceFeatureByImgActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name="com.freeview.facerecognizedemo.activity.GetFaceFeatureByByteActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name="com.freeview.facerecognizedemo.activity.CompareFeatureActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name="com.freeview.facerecognizedemo.activity.SetMiniFaceActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name="com.freeview.facerecognizedemo.activity.CameraSettingActivity"
+            android:exported="false"/>
+
+        <!-- 第三方库的Activity，如果没有intent-filter，设置为false -->
+        <activity
+            android:name="com.linchaolong.android.imagepicker.cropper.CropImageActivity"
+            android:theme="@style/Base.Theme.AppCompat"
+            android:exported="false"/>
+
+    </application>
+
+</manifest>
